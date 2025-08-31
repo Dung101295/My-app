@@ -1,0 +1,49 @@
+.article-detail .ad-header { margin: 8px 0 12px; }
+.article-detail .ad-title {
+  color: #e53935; /* đỏ nổi bật */
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 0 6px;
+  text-align: center;
+}
+.article-detail .ad-date { color:#999; font-size:.9rem; }
+
+.article-detail .ad-actions { gap: 8px; flex-wrap: wrap; }
+.article-detail .ad-share { gap: 6px; }
+.article-detail .ad-share-btn {
+  width:32px; height:32px; border-radius:50%;
+  display:inline-flex; align-items:center; justify-content:center;
+  color:#fff; text-decoration:none;
+}
+.article-detail .ad-share-btn.fb{ background:#1877f2; }
+.article-detail .ad-share-btn.tw{ background:#1da1f2; }
+.article-detail .ad-share-btn.in{ background:#0a66c2; }
+
+.article-detail .ad-cover img{
+  width:100%; border-radius:8px; object-fit:cover; display:block;
+}
+
+.article-detail .ad-content img{ max-width:100%; height:auto; border-radius:6px; }
+.article-detail .ad-content p{ line-height:1.7; margin: 12px 0; }
+.article-detail .ad-content h2,
+.article-detail .ad-content h3{ margin-top:18px; margin-bottom:8px; }
+
+.ad-side .ad-related { margin: 0; }
+.ad-related-item{ display:flex; gap:10px; text-decoration:none; }
+.ad-related-item img{
+  width:80px; height:60px; object-fit:cover; border-radius:4px; flex:0 0 auto;
+}
+.ad-related-title{ font-weight:600; color:#222; line-height:1.3; }
+.ad-related-item:hover .ad-related-title{ color:#1e87f0; }
+.article-detail .ad-content {
+  background-color: white;
+}
+
+/* Responsive */
+@media (max-width: 960px){
+  .article-detail .ad-title{ font-size: 1.6rem; }
+  .ad-related-item img{ width:72px; height:54px; }
+}
+@media (max-width: 640px){
+  .article-detail .ad-tools{ width:100%; display:flex; justify-content:flex-end; gap:8px; }
+}

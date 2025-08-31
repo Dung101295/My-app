@@ -1,0 +1,119 @@
+/* ====== GALLERY ====== */
+.amthuc-detail .main-gallery {
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.amthuc-detail .main-gallery .main-img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+/* thumbs mặc định: hàng ngang, cuộn được */
+.amthuc-detail .thumbs {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 2px;
+  scroll-snap-type: x mandatory;
+}
+
+.amthuc-detail .thumbs img {
+  width: 120px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 4px;
+  cursor: pointer;
+  opacity: .85;
+  transition: transform .2s ease, opacity .2s ease;
+  scroll-snap-align: start;
+}
+
+.amthuc-detail .thumbs img:hover { opacity: 1; transform: scale(1.02); }
+.amthuc-detail .thumbs img.active { box-shadow: 0 0 0 2px #1e87f0 inset; opacity: 1; }
+
+/* ====== QUICK INFO BAR ====== */
+.amthuc-detail .quick-info {
+  background: #f0f9ff;
+  border: 1px solid #e6f2fb;
+  padding: 12px 16px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 16px 24px;
+  flex-wrap: wrap;              /* cho phép xuống dòng khi hẹp */
+}
+
+.amthuc-detail .quick-info > div {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 28px;
+  line-height: 1.3;
+}
+
+.amthuc-detail .quick-info svg { opacity: .9; }
+
+/* ====== CONTENT ====== */
+.amthuc-detail .title {
+  color: #c2185b;
+  text-transform: uppercase;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.amthuc-detail .uk-card { border-radius: 8px; }
+
+/* ====== RESPONSIVE BREAKPOINTS ====== */
+
+/* Tablet (<= 1024px) */
+@media (max-width: 1024px) {
+  .amthuc-detail .thumbs img {
+    width: 100px;
+    height: 70px;
+  }
+  .amthuc-detail .quick-info {
+    gap: 12px 16px;
+  }
+  /* địa chỉ dài chiếm full dòng để đỡ vỡ layout */
+  .amthuc-detail .quick-info > div:nth-of-type(3) {
+    flex: 1 1 100%;
+  }
+}
+
+/* Mobile (<= 768px) */
+@media (max-width: 768px) {
+  .amthuc-detail .main-gallery .main-img {
+    aspect-ratio: 4 / 3;       /* ảnh cao hơn chút cho mobile */
+  }
+  .amthuc-detail .thumbs img {
+    width: 92px;
+    height: 64px;
+  }
+  .amthuc-detail .quick-info {
+    padding: 10px 12px;
+    border-radius: 6px;
+  }
+  .amthuc-detail .quick-info > div {
+    flex: 1 1 45%;             /* mỗi mục chiếm ~nửa hàng */
+  }
+  .amthuc-detail .quick-info > div:nth-of-type(3) {
+    flex: 1 1 100%;            /* địa chỉ luôn full hàng */
+  }
+  .amthuc-detail .quick-info .uk-button {
+    flex: 1 1 100%;            /* nút Đặt bàn full width */
+  }
+}
+
+/* Mini mobile (<= 360px) */
+@media (max-width: 360px) {
+  .amthuc-detail .thumbs img {
+    width: 80px;
+    height: 56px;
+  }
+}

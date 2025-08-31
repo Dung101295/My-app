@@ -1,0 +1,46 @@
+.topbar {
+  background: #a00052;            /* màu hồng đậm như ảnh */
+  color: #fff;
+  font-size: 12px;
+  line-height: 34px;
+  min-height: 34px;
+}
+
+.topbar .tb-item { display: inline-flex; align-items: center; gap: 6px; }
+.topbar .tb-ico { margin-right: 4px; }
+.topbar .tb-text { opacity: .95; }
+
+.topbar .tb-sep {
+  display: inline-block;
+  width: 1px;
+  height: 16px;
+  background: rgba(255,255,255,.35);
+  margin: 0 12px;
+}
+
+.topbar .tb-right { gap: 10px; }
+.topbar .tb-flag {
+  text-decoration: none;
+  font-size: 18px;
+  line-height: 1;
+  transform: translateY(1px);
+}
+.topbar .tb-auth {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  color: #fff;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  text-decoration: none;
+  padding: 0 4px;
+}
+
+/* responsive nhỏ: ẩn bớt chữ, giữ icon */
+@media (max-width: 640px) {
+  .topbar { font-size: 11px; }
+  .topbar .tb-sep { margin: 0 8px; }
+  .topbar .tb-text { display: none; }           /* chỉ hiển thị biểu tượng */
+  .topbar .tb-auth span { display: none; }      /* ẩn chữ 'Đăng nhập' */
+}

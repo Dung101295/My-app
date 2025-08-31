@@ -1,0 +1,17 @@
+.fliter-sidebar>.uk-card {
+    padding: 15px;
+}
+.fliter-sidebar .uk-accordion-content {
+    color: #009ae5;
+    font-size: 1.1rem;
+}
+.fliter-sidebar .uk-accordion-content label:hover {
+    cursor: pointer;
+}
+.fliter-sidebar .uk-accordion-content label input{
+    width: 1.2rem;
+    height: 1.2rem;
+}
+.fliter-sidebar .uk-accordion-content label:hover input{
+    border-color: #009ae5;
+}

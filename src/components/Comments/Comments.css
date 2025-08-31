@@ -1,0 +1,67 @@
+/* Hộp bình luận */
+.cmt-box {
+  margin-top: 20px;
+}
+
+.cmt-box h4 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Form nhập */
+.cmt-box textarea {
+  resize: vertical;
+}
+
+/* Danh sách bình luận */
+.uk-comment-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.uk-comment {
+  background: #fafafa;
+  border-radius: 6px;
+  padding: 12px;
+  border: 1px solid #eee;
+}
+
+.uk-comment + .uk-comment {
+  margin-top: 10px;
+}
+
+.uk-comment-avatar {
+  border-radius: 50%;
+  border: 1px solid #ddd;
+}
+
+.uk-comment-title a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 600;
+}
+
+.uk-comment-title a:hover {
+  text-decoration: underline;
+}
+
+.uk-comment-meta {
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.uk-comment-body {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Nút xóa */
+.uk-button-text.uk-text-danger {
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.uk-button-text.uk-text-danger:hover {
+  color: #e53935 !important;
+}

@@ -1,0 +1,2 @@
+.video-thumb { display:flex; align-items:center; gap:8px; padding:6px 0; }
+.video-thumb.is-active { font-weight:600; color:#1e87f0; }

@@ -1,0 +1,105 @@
+.header .uk-navbar-nav > li > a {
+  font-weight: bold;
+  font-size: 1rem;
+}
+.my-nav-tab li:hover > a:hover {
+  color: #B2005E;
+}
+
+.full-width {
+  width: 100% !important;
+}
+/* .width-min-menu-map {
+  min-width: 1200px;
+} */
+/* ====== Cơ bản cho Navbar ====== */
+.header .uk-navbar-container {
+  background: #fff;
+}
+
+/* Link trên thanh nav*/
+.header .uk-navbar-nav > li > a {
+  font-weight: 600;
+  font-size: 1rem; 
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ====== Dropdown ====== */
+.header .uk-navbar-dropdown.header-dropdown {
+  min-width: 1200px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  left: 0 !important;
+}
+
+/* item trong dropdown: icon + text nằm cùng hàng */
+.header .uk-navbar-dropdown-nav li a {
+  display: flex;
+  align-items: center;
+  gap: 8px;           /* khoảng cách icon - chữ */
+  padding: 8px 10px;  /* vùng bấm to, dễ click */
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+/* icon trong dropdown theo màu chữ, cỡ 1rem */
+.header .uk-navbar-dropdown-nav li a svg {
+  font-size: 2rem;
+  color: inherit;
+}
+
+/* hover đẹp mắt theo tông UIKit */
+.header .uk-navbar-dropdown-nav li a:hover {
+  background: #f5f5f5;
+  color: #B2005E;
+  border-radius: 6px;
+}
+.grid-box-1 li{
+  padding-left: 0px;
+}
+
+.grid-box-1 span {
+  display: block;
+}
+
+.menu-icons li a {
+  display: flex;
+  flex-direction: column; /* icon trên, chữ dưới */
+  align-items: center;
+  text-align: center;
+  padding: 10px;
+}
+
+.menu-icons li a .menu-icon {
+  font-size: 24px;
+  margin-bottom: 5px;
+  color: #2c3e50; /* màu icon */
+}
+
+.menu-icons li a span {
+  font-size: 14px;
+  color: #333;
+}
+.my-nav-tab .uk-navbar-nav>li>a.nav-active {
+  color: #B2005E;
+}
+
+/* ====== (Tùy chọn) Dropbar full width toàn màn hình ====== */
+/* Nếu muốn vùng dropbar (khi bật dropbar: true) tràn toàn bộ chiều ngang, thì bật hai dòng dưới. Mặc định UIKit có thể giới hạn theo container. */
+.header .uk-navbar-dropbar {
+  width: 100vw !important;
+  max-width: 100% !important;
+  left: 0 !important;
+}
+
+/* Responsive nhỏ gọn hơn trên mobile */
+@media (max-width: 768px) {
+  .header .uk-navbar-dropdown.header-dropdown {
+    padding: 8px 12px;
+    min-width: 220px;
+  }
+  .header .uk-navbar-dropdown-nav li a {
+    padding: 6px 8px;
+  }
+}

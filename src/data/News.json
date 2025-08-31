@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Đồng Tháp tổ chức Tuần lễ Văn hóa – Du lịch Sen 2025",
+    "date": "10/05/2025",
+    "cover": "/images/news/sen-festival-2025.jpg",
+    "thumb": "/images/news/sen-festival-2025-thumb.jpg",
+    "contentHtml": "<p>Tuần lễ Văn hóa – Du lịch Sen 2025 sẽ diễn ra tại TP. Cao Lãnh với nhiều hoạt động đặc sắc như hội chợ sản phẩm OCOP, đêm hội Sen hồng, triển lãm ảnh và nghệ thuật đường phố.</p><p>Sự kiện nhằm quảng bá hình ảnh Đồng Tháp thân thiện, hiếu khách và phát huy giá trị văn hóa Sen.</p>"
+  },
+  {
+    "id": 2,
+    "title": "Lễ hội Bánh dân gian Nam Bộ 2025 tại Cần Thơ",
+    "date": "22/04/2025",
+    "cover": "/images/news/banh-dan-gian-2025.jpg",
+    "thumb": "/images/news/banh-dan-gian-2025-thumb.jpg",
+    "contentHtml": "<p>Lễ hội Bánh dân gian Nam Bộ lần thứ 12 thu hút hơn 200 gian hàng trong và ngoài nước, giới thiệu hàng trăm loại bánh truyền thống.</p><p>Đây là cơ hội để du khách trải nghiệm hương vị độc đáo và tìm hiểu văn hóa ẩm thực vùng sông nước.</p>"
+  },
+  {
+    "id": 3,
+    "title": "Đà Nẵng khai trương tuyến phố đi bộ Bạch Đằng",
+    "date": "05/06/2025",
+    "cover": "/images/news/pho-di-bo-bach-dang.jpg",
+    "thumb": "/images/news/pho-di-bo-bach-dang-thumb.jpg",
+    "contentHtml": "<p>Tuyến phố đi bộ Bạch Đằng chính thức hoạt động vào tháng 6/2025, trở thành điểm nhấn du lịch về đêm của Đà Nẵng.</p><p>Du khách có thể thưởng thức ẩm thực, biểu diễn nghệ thuật đường phố và tham gia nhiều hoạt động tương tác.</p>"
+  },
+  {
+    "id": 4,
+    "title": "Festival Biển Nha Trang 2025 trở lại với nhiều chương trình đặc sắc",
+    "date": "12/07/2025",
+    "cover": "/images/news/festival-bien-nhatrang-2025.jpg",
+    "thumb": "/images/news/festival-bien-nhatrang-2025-thumb.jpg",
+    "contentHtml": "<p>Festival Biển Nha Trang 2025 dự kiến tổ chức trong 4 ngày với hơn 60 hoạt động văn hóa, nghệ thuật và thể thao biển.</p><p>Sự kiện góp phần khẳng định thương hiệu du lịch biển đảo Việt Nam.</p>"
+  },
+  {
+    "id": 5,
+    "title": "Lễ hội Áo dài TP. Hồ Chí Minh 2025",
+    "date": "01/03/2025",
+    "cover": "/images/news/le-hoi-ao-dai-2025.jpg",
+    "thumb": "/images/news/le-hoi-ao-dai-2025-thumb.jpg",
+    "contentHtml": "<p>Lễ hội Áo dài TP. Hồ Chí Minh lần thứ 12 tiếp tục tôn vinh vẻ đẹp truyền thống và đương đại của tà áo dài Việt Nam.</p><p>Chuỗi sự kiện gồm triển lãm, biểu diễn nghệ thuật và diễu hành áo dài trên phố đi bộ Nguyễn Huệ.</p>"
+  },
+  {
+    "id": 6,
+    "title": "Hội chợ Du lịch Quốc tế Việt Nam (VITM) Hà Nội 2025",
+    "date": "03/04/2025",
+    "cover": "/images/news/vitm-hanoi-2025.jpg",
+    "thumb": "/images/news/vitm-hanoi-2025-thumb.jpg",
+    "contentHtml": "<p>Hội chợ Du lịch Quốc tế Việt Nam VITM 2025 tại Hà Nội có sự tham gia của hơn 50 quốc gia và vùng lãnh thổ.</p><p>Đây là cơ hội để doanh nghiệp quảng bá sản phẩm, mở rộng hợp tác và giới thiệu các tour khuyến mãi hấp dẫn.</p>"
+  },
+  {
+    "id": 7,
+    "title": "Hội An mở rộng không gian phố cổ phục vụ khách du lịch",
+    "date": "18/08/2025",
+    "cover": "/images/news/hoi-an-2025.jpg",
+    "thumb": "/images/news/hoi-an-2025-thumb.jpg",
+    "contentHtml": "<p>Hội An sẽ mở rộng khu phố đi bộ thêm nhiều tuyến đường mới nhằm giảm tải cho khu trung tâm.</p><p>Khách tham quan có thể trải nghiệm thêm các hoạt động trình diễn nghệ thuật và ẩm thực đặc trưng Quảng Nam.</p>"
+  },
+  {
+    "id": 8,
+    "title": "Festival Huế 2025: Di sản văn hóa và hội nhập",
+    "date": "30/04/2025",
+    "cover": "/images/news/festival-hue-2025.jpg",
+    "thumb": "/images/news/festival-hue-2025-thumb.jpg",
+    "contentHtml": "<p>Festival Huế 2025 là sự kiện văn hóa quốc gia, quy tụ hàng trăm tiết mục nghệ thuật đặc sắc đến từ nhiều quốc gia.</p><p>Sự kiện nhằm tôn vinh di sản Cố đô Huế và thúc đẩy giao lưu văn hóa quốc tế.</p>"
+  },
+  {
+    "id": 9,
+    "title": "Ngày hội Văn hóa các dân tộc Việt Nam 2025",
+    "date": "19/04/2025",
+    "cover": "/images/news/van-hoa-dan-toc-2025.jpg",
+    "thumb": "/images/news/van-hoa-dan-toc-2025-thumb.jpg",
+    "contentHtml": "<p>Ngày hội Văn hóa các dân tộc Việt Nam 2025 diễn ra tại Làng Văn hóa – Du lịch các dân tộc Việt Nam (Hà Nội).</p><p>Sự kiện giới thiệu phong tục, tập quán, trang phục và nghệ thuật trình diễn của nhiều dân tộc anh em.</p>"
+  },
+  {
+    "id": 10,
+    "title": "Lễ hội pháo hoa quốc tế Đà Nẵng 2025",
+    "date": "20/06/2025",
+    "cover": "/images/news/da-nang-firework-2025.jpg",
+    "thumb": "/images/news/da-nang-firework-2025-thumb.jpg",
+    "contentHtml": "<p>Lễ hội pháo hoa quốc tế Đà Nẵng 2025 quy tụ các đội thi đến từ 8 quốc gia, hứa hẹn mang đến những màn trình diễn mãn nhãn.</p><p>Đây là sự kiện thường niên góp phần xây dựng thương hiệu “Đà Nẵng – thành phố pháo hoa”.</p>"
+  }
+]

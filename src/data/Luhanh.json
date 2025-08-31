@@ -1,0 +1,414 @@
+[
+  {
+    "id": 1,
+    "logo": "/images/luhanh01.jpg",
+    "name": "DNTN Dịch Vụ Du Lịch Ngọc Quỳnh",
+    "rating": 0,
+    "reviews": 0,
+    "email": "dulichngocquynh@gmail.com",
+    "phone": "02773 501 961",
+    "address": "72 Phạm Ngũ Lão, Phường 1, TP. Cao Lãnh, Đồng Tháp",
+    "website": "",
+    "location": "Tỉnh Đồng Tháp",
+    "tourType": "Nội địa",
+    "companyType": "Lữ hành nội địa",
+    "seats": 29,
+    "intro": "Đơn vị tổ chức tour ngắn ngày, tham quan làng hoa, rừng tràm, cánh đồng sen."
+  },
+  {
+    "id": 2,
+    "logo": "/images/luhanh02.jpg",
+    "name": "Công ty TNHH TM DV Du Lịch Hiền Hòa",
+    "rating": 1.5,
+    "reviews": 2,
+    "email": "guidehoangnguyen.ddt@gmail.com",
+    "phone": "0989 881 723",
+    "address": "Số 35 Trần Phú, Phường 1, TP. Cao Lãnh, Đồng Tháp",
+    "website": "",
+    "location": "Tỉnh Đồng Tháp",
+    "tourType": "Nội địa",
+    "companyType": "Lữ hành nội địa",
+    "seats": 45,
+    "intro": "Tour khám phá Đồng Tháp Mười, trải nghiệm văn hoá – ẩm thực địa phương.",
+    "tours": [
+      {
+        "id": "T001",
+        "title": "Du lịch Cần Thơ - Châu Đốc - Rừng Tràm Trà Sư",
+        "days": 3,
+        "departTime": "09:27",
+        "remaining": 17,
+        "price": 2790000,
+        "image": "/images/luhanh/tour-01.jpg"
+      },
+      {
+        "id": "T002",
+        "title": "Du lịch Hộ Tràm - Suối Khoáng Nóng Bình Châu",
+        "days": 3,
+        "departTime": "09:33",
+        "remaining": 19,
+        "price": 2429000,
+        "image": "/images/luhanh/tour-02.jpg"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "logo": "/images/luhanh03.jpg",
+    "name": "Công Ty TNHH TMDVDL Sen Đồng Tháp",
+    "rating": 0,
+    "reviews": 0,
+    "email": "sendongthaptourist@gmail.com",
+    "phone": "02773 708 283",
+    "address": "TP. Cao Lãnh, Đồng Tháp",
+    "website": "",
+    "location": "Tỉnh Đồng Tháp",
+    "tourType": "Sinh thái",
+    "companyType": "Lữ hành nội địa",
+    "seats": 29,
+    "intro": "Chuyên tour sinh thái, chụp ảnh mùa sen, chèo xuồng, trải nghiệm nông nghiệp.",
+    "tours": [
+      {
+        "id": "T001",
+        "title": "Du lịch Cần Thơ - Châu Đốc - Rừng Tràm Trà Sư",
+        "days": 3,
+        "departTime": "09:27",
+        "remaining": 17,
+        "price": 2790000,
+        "image": "/images/luhanh/tour-01.jpg"
+      },
+      {
+        "id": "T002",
+        "title": "Du lịch Hộ Tràm - Suối Khoáng Nóng Bình Châu",
+        "days": 3,
+        "departTime": "09:33",
+        "remaining": 19,
+        "price": 2429000,
+        "image": "/images/luhanh/tour-02.jpg"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "logo": "/images/luhanh04.jpg",
+    "name": "Đồng Sen Travel",
+    "rating": 4.3,
+    "reviews": 18,
+    "email": "contact@dongsentravel.vn",
+    "phone": "0277 356 8899",
+    "address": "Sa Đéc, Đồng Tháp",
+    "website": "https://dongsentravel.vn",
+    "location": "TP. Sa Đéc",
+    "tourType": "Nội địa",
+    "companyType": "Lữ hành nội địa",
+    "seats": 35,
+    "intro": "City tour Sa Đéc – nhà cổ Huỳnh Thuỷ Lê – làng hoa Tân Quy Đông.",
+    "tours": [
+      {
+        "id": "T001",
+        "title": "Du lịch Cần Thơ - Châu Đốc - Rừng Tràm Trà Sư",
+        "days": 3,
+        "departTime": "09:27",
+        "remaining": 17,
+        "price": 2790000,
+        "image": "/images/luhanh/tour-01.jpg"
+      },
+      {
+        "id": "T002",
+        "title": "Du lịch Hộ Tràm - Suối Khoáng Nóng Bình Châu",
+        "days": 3,
+        "departTime": "09:33",
+        "remaining": 19,
+        "price": 2429000,
+        "image": "/images/luhanh/tour-02.jpg"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "logo": "/images/luhanh05.jpg",
+    "name": "Lotus Mekong Tours",
+    "rating": 4.8,
+    "reviews": 52,
+    "email": "hello@lotusmekong.com",
+    "phone": "0277 377 1122",
+    "address": "Cao Lãnh, Đồng Tháp",
+    "website": "https://lotusmekong.com",
+    "location": "TP. Cao Lãnh",
+    "tourType": "Quốc tế",
+    "companyType": "Lữ hành quốc tế",
+    "seats": 45,
+    "intro": "Liên tuyến miền Tây – Phnom Penh – Siem Reap, dịch vụ chuẩn quốc tế.",
+    "tours": [
+      {
+        "id": "T001",
+        "title": "Du lịch Cần Thơ - Châu Đốc - Rừng Tràm Trà Sư",
+        "days": 3,
+        "departTime": "09:27",
+        "remaining": 17,
+        "price": 2790000,
+        "image": "/images/luhanh/tour-01.jpg"
+      },
+      {
+        "id": "T002",
+        "title": "Du lịch Hộ Tràm - Suối Khoáng Nóng Bình Châu",
+        "days": 3,
+        "departTime": "09:33",
+        "remaining": 19,
+        "price": 2429000,
+        "image": "/images/luhanh/tour-02.jpg"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "logo": "/images/luhanh06.jpg",
+    "name": "Sen Hồng Tourist",
+    "rating": 3.9,
+    "reviews": 23,
+    "email": "booking@senhongtourist.vn",
+    "phone": "0277 388 2233",
+    "address": "Lai Vung, Đồng Tháp",
+    "website": "",
+    "location": "Huyện Lai Vung",
+    "tourType": "Sinh thái",
+    "companyType": "Đại lý du lịch",
+    "seats": 16,
+    "intro": "Tour miệt vườn, thưởng thức quýt hồng Lai Vung, trải nghiệm làm bánh dân gian.",
+    "tours": [
+      {
+        "id": "T001",
+        "title": "Du lịch Cần Thơ - Châu Đốc - Rừng Tràm Trà Sư",
+        "days": 3,
+        "departTime": "09:27",
+        "remaining": 17,
+        "price": 2790000,
+        "image": "/images/luhanh/tour-01.jpg"
+      },
+      {
+        "id": "T002",
+        "title": "Du lịch Hộ Tràm - Suối Khoáng Nóng Bình Châu",
+        "days": 3,
+        "departTime": "09:33",
+        "remaining": 19,
+        "price": 2429000,
+        "image": "/images/luhanh/tour-02.jpg"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "logo": "/images/luhanh07.jpg",
+    "name": "Mekong Heritage Travel",
+    "rating": 4.6,
+    "reviews": 41,
+    "email": "support@mekongheritage.vn",
+    "phone": "0277 399 6677",
+    "address": "Hồng Ngự, Đồng Tháp",
+    "website": "https://mekongheritage.vn",
+    "location": "TP. Hồng Ngự",
+    "tourType": "Quốc tế",
+    "companyType": "Lữ hành quốc tế",
+    "seats": 29,
+    "intro": "Tour đường sông dọc sông Tiền – sông Hậu kết nối Campuchia.",
+    "tours": [
+      {
+        "id": "T001",
+        "title": "Du lịch Cần Thơ - Châu Đốc - Rừng Tràm Trà Sư",
+        "days": 3,
+        "departTime": "09:27",
+        "remaining": 17,
+        "price": 2790000,
+        "image": "/images/luhanh/tour-01.jpg"
+      },
+      {
+        "id": "T002",
+        "title": "Du lịch Hộ Tràm - Suối Khoáng Nóng Bình Châu",
+        "days": 3,
+        "departTime": "09:33",
+        "remaining": 19,
+        "price": 2429000,
+        "image": "/images/luhanh/tour-02.jpg"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "logo": "/images/luhanh08.jpg",
+    "name": "Viviet Travel",
+    "rating": 4.2,
+    "reviews": 20,
+    "email": "sale@viviettravel.vn",
+    "phone": "0277 355 7788",
+    "address": "Cao Lãnh, Đồng Tháp",
+    "website": "",
+    "location": "TP. Cao Lãnh",
+    "tourType": "Nội địa",
+    "companyType": "Đại lý du lịch",
+    "seats": 7,
+    "intro": "Đại lý vé máy bay – đặt phòng – tour miền Tây trọn gói.",
+    "tours": [
+      {
+        "id": "T001",
+        "title": "Du lịch Cần Thơ - Châu Đốc - Rừng Tràm Trà Sư",
+        "days": 3,
+        "departTime": "09:27",
+        "remaining": 17,
+        "price": 2790000,
+        "image": "/images/luhanh/tour-01.jpg"
+      },
+      {
+        "id": "T002",
+        "title": "Du lịch Hộ Tràm - Suối Khoáng Nóng Bình Châu",
+        "days": 3,
+        "departTime": "09:33",
+        "remaining": 19,
+        "price": 2429000,
+        "image": "/images/luhanh/tour-02.jpg"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "logo": "/images/luhanh09.jpg",
+    "name": "Sa Dec Discovery",
+    "rating": 4.1,
+    "reviews": 12,
+    "email": "info@sadecdiscovery.vn",
+    "phone": "0277 388 4455",
+    "address": "Sa Đéc, Đồng Tháp",
+    "website": "",
+    "location": "TP. Sa Đéc",
+    "tourType": "City tour",
+    "companyType": "Đại lý du lịch",
+    "seats": 16,
+    "intro": "City tour Sa Đéc, xe điện tham quan làng hoa, trải nghiệm ẩm thực.",
+    "tours": [
+      {
+        "id": "T001",
+        "title": "Du lịch Cần Thơ - Châu Đốc - Rừng Tràm Trà Sư",
+        "days": 3,
+        "departTime": "09:27",
+        "remaining": 17,
+        "price": 2790000,
+        "image": "/images/luhanh/tour-01.jpg"
+      },
+      {
+        "id": "T002",
+        "title": "Du lịch Hộ Tràm - Suối Khoáng Nóng Bình Châu",
+        "days": 3,
+        "departTime": "09:33",
+        "remaining": 19,
+        "price": 2429000,
+        "image": "/images/luhanh/tour-02.jpg"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "logo": "/images/luhanh10.jpg",
+    "name": "GoDongThap Travel",
+    "rating": 4.9,
+    "reviews": 64,
+    "email": "cs@godongthap.travel",
+    "phone": "0277 377 8899",
+    "address": "Cao Lãnh, Đồng Tháp",
+    "website": "https://godongthap.travel",
+    "location": "TP. Cao Lãnh",
+    "tourType": "Nội địa",
+    "companyType": "Lữ hành nội địa",
+    "seats": 45,
+    "intro": "Tour chuyên sâu về văn hoá – lịch sử Đồng Tháp, nhóm khách gia đình & công ty.",
+    "tours": [
+      {
+        "id": "T001",
+        "title": "Du lịch Cần Thơ - Châu Đốc - Rừng Tràm Trà Sư",
+        "days": 3,
+        "departTime": "09:27",
+        "remaining": 17,
+        "price": 2790000,
+        "image": "/images/luhanh/tour-01.jpg"
+      },
+      {
+        "id": "T002",
+        "title": "Du lịch Hộ Tràm - Suối Khoáng Nóng Bình Châu",
+        "days": 3,
+        "departTime": "09:33",
+        "remaining": 19,
+        "price": 2429000,
+        "image": "/images/luhanh/tour-02.jpg"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "logo": "/images/luhanh11.jpg",
+    "name": "An Phú Tourist",
+    "rating": 3.7,
+    "reviews": 9,
+    "email": "booking@anphutourist.vn",
+    "phone": "0277 389 9988",
+    "address": "Tam Nông, Đồng Tháp",
+    "website": "",
+    "location": "Huyện Tam Nông",
+    "tourType": "Sinh thái",
+    "companyType": "Lữ hành nội địa",
+    "seats": 29,
+    "intro": "Khám phá Tràm Chim – coi sếu đầu đỏ – trải nghiệm xuồng ba lá.",
+    "tours": [
+      {
+        "id": "T001",
+        "title": "Du lịch Cần Thơ - Châu Đốc - Rừng Tràm Trà Sư",
+        "days": 3,
+        "departTime": "09:27",
+        "remaining": 17,
+        "price": 2790000,
+        "image": "/images/luhanh/tour-01.jpg"
+      },
+      {
+        "id": "T002",
+        "title": "Du lịch Hộ Tràm - Suối Khoáng Nóng Bình Châu",
+        "days": 3,
+        "departTime": "09:33",
+        "remaining": 19,
+        "price": 2429000,
+        "image": "/images/luhanh/tour-02.jpg"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "logo": "/images/luhanh12.jpg",
+    "name": "Premium Indochina Travel",
+    "rating": 4.5,
+    "reviews": 31,
+    "email": "hello@premiumindochina.com",
+    "phone": "0277 355 1122",
+    "address": "Cao Lãnh, Đồng Tháp",
+    "website": "https://premiumindochina.com",
+    "location": "TP. Cao Lãnh",
+    "tourType": "Quốc tế",
+    "companyType": "Lữ hành quốc tế",
+    "seats": 35,
+    "intro": "Tour liên quốc gia Việt Nam – Campuchia – Lào, dịch vụ chuẩn 4-5*.",
+    "tours": [
+      {
+        "id": "T001",
+        "title": "Du lịch Cần Thơ - Châu Đốc - Rừng Tràm Trà Sư",
+        "days": 3,
+        "departTime": "09:27",
+        "remaining": 17,
+        "price": 2790000,
+        "image": "/images/luhanh/tour-01.jpg"
+      },
+      {
+        "id": "T002",
+        "title": "Du lịch Hộ Tràm - Suối Khoáng Nóng Bình Châu",
+        "days": 3,
+        "departTime": "09:33",
+        "remaining": 19,
+        "price": 2429000,
+        "image": "/images/luhanh/tour-02.jpg"
+      }
+    ]
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "type": "Lễ hội",
+    "image": "/images/lehoi/lhsk1.jpg",
+    "cover": "/images/lehoi/lhsk1.jpg",
+    "title": "Lễ hội Chùa Hương",
+    "time": "03/02/2025 - 30/04/2025",
+    "createdAt": "2025-08-27",
+    "description": "Lễ hội Chùa Hương diễn ra tại Mỹ Đức, Hà Nội, là một trong những lễ hội lớn nhất Việt Nam, thu hút hàng triệu khách hành hương và du lịch mỗi năm.",
+    "contentHtml":"<h3 class='uk-text-center'>Lorem Ipsum</h3><h3>What is Lorem Ipsum?</h3><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>"
+  },
+  {
+    "id": 2,
+    "type": "Sự kiện",
+    "image": "/images/lehoi/lhsk2.jpg",
+    "cover": "/images/lehoi/lhsk2.jpg",
+    "title": "Festival Huế",
+    "time": "26/04/2025 - 01/05/2025",
+    "createdAt": "2025-08-27",
+    "description": "Festival Huế là sự kiện văn hóa nghệ thuật quốc tế với nhiều chương trình biểu diễn, tái hiện di sản văn hóa cố đô Huế và giao lưu văn hóa toàn cầu.",
+    "contentHtml":"<h3 class='uk-text-center'>Lorem Ipsum</h3><h3>What is Lorem Ipsum?</h3><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>"
+  },
+  {
+    "id": 3,
+    "type": "Lễ hội & Sự kiện",
+    "image": "/images/lehoi/lhsk3.jpg",
+    "cover": "/images/lehoi/lhsk3.jpg",
+    "title": "Lễ hội pháo hoa quốc tế Đà Nẵng",
+    "time": "01/06/2025 - 06/07/2025",
+    "createdAt": "2025-08-27",
+    "description": "Lễ hội pháo hoa quốc tế Đà Nẵng quy tụ các đội bắn pháo hoa hàng đầu thế giới, mang đến những màn trình diễn ánh sáng rực rỡ bên bờ sông Hàn.",
+    "contentHtml":"<h3 class='uk-text-center'>Lorem Ipsum</h3><h3>What is Lorem Ipsum?</h3><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>"
+  },
+  {
+    "id": 4,
+    "type": "Lễ hội",
+    "image": "/images/lehoi/lhsk4.jpg",
+    "cover": "/images/lehoi/lhsk4.jpg",
+    "title": "Giỗ Tổ Hùng Vương",
+    "time": "09/04/2025",
+    "createdAt": "2025-08-27",
+    "description": "Giỗ Tổ Hùng Vương là ngày hội quốc gia tưởng nhớ công ơn dựng nước của các Vua Hùng. Người dân cả nước hướng về đất Tổ Phú Thọ để dâng hương tưởng niệm.",
+    "contentHtml":"<h3 class='uk-text-center'>Lorem Ipsum</h3><h3>What is Lorem Ipsum?</h3><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>"
+  },
+  {
+    "id": 5,
+    "type": "Sự kiện",
+    "image": "/images/lehoi/lhsk5.jpg",
+    "cover": "/images/lehoi/lhsk5.jpg",
+    "title": "Ngày Quốc khánh Việt Nam",
+    "time": "02/09/2025",
+    "createdAt": "2025-08-27",
+    "description": "Ngày Quốc khánh 2/9 kỷ niệm sự kiện Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình năm 1945, khai sinh nước Việt Nam Dân chủ Cộng hòa.",
+    "contentHtml":"<h3 class='uk-text-center'>Lorem Ipsum</h3><h3>What is Lorem Ipsum?</h3><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>"
+  },
+  {
+    "id": 6,
+    "type": "Lễ hội",
+    "image": "/images/lehoi/lhsk6.jpg",
+    "cover": "/images/lehoi/lhsk6.jpg",
+    "title": "Lễ hội Đền Gióng",
+    "time": "15/01/2025 - 18/01/2025",
+    "createdAt": "2025-08-27",
+    "description": "Lễ hội Đền Gióng diễn ra tại Sóc Sơn (Hà Nội), nhằm tưởng nhớ Thánh Gióng – một trong Tứ bất tử của tín ngưỡng dân gian Việt Nam.",
+    "contentHtml":"<h3 class='uk-text-center'>Lorem Ipsum</h3><h3>What is Lorem Ipsum?</h3><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>"
+  },
+  {
+    "id": 7,
+    "type": "Sự kiện",
+    "image": "/images/lehoi/lhsk7.jpg",
+    "cover": "/images/lehoi/lhsk7.jpg",
+    "title": "Festival Biển Nha Trang",
+    "time": "12/07/2025 - 15/07/2025",
+    "createdAt": "2025-08-27",
+    "description": "Festival Biển Nha Trang tổ chức 2 năm một lần với nhiều hoạt động văn hóa, thể thao, hội chợ và chương trình nghệ thuật đặc sắc ven biển.",
+    "contentHtml":"<h3 class='uk-text-center'>Lorem Ipsum</h3><h3>What is Lorem Ipsum?</h3><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>"
+  },
+  {
+    "id": 8,
+    "type": "Lễ hội",
+    "image": "/images/lehoi/lhsk7.jpg",
+    "cover": "/images/lehoi/lhsk7.jpg",
+    "title": "Lễ hội Ok Om Bok",
+    "time": "15/11/2025",
+    "createdAt": "2025-08-27",
+    "description": "Lễ hội Ok Om Bok của đồng bào Khmer Nam Bộ mang ý nghĩa tạ ơn thần Mặt Trăng, diễn ra với các hoạt động đua ghe ngo, thả đèn nước lung linh.",
+    "contentHtml":"<h3 class='uk-text-center'>Lorem Ipsum</h3><h3>What is Lorem Ipsum?</h3><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>"
+  },
+  {
+    "id": 9,
+    "type": "Sự kiện",
+    "image": "/images/lehoi/lhsk3.jpg",
+    "cover": "/images/lehoi/lhsk3.jpg",
+    "title": "Hội chợ Du lịch Quốc tế Hà Nội (VITM)",
+    "time": "03/04/2025 - 06/04/2025",
+    "createdAt": "2025-08-27",
+    "description": "Hội chợ Du lịch Quốc tế Hà Nội quy tụ hàng trăm doanh nghiệp lữ hành trong và ngoài nước, là sự kiện xúc tiến du lịch lớn nhất cả nước.",
+    "contentHtml":"<h3 class='uk-text-center'>Lorem Ipsum</h3><h3>What is Lorem Ipsum?</h3><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>"
+  },
+  {
+    "id": 10,
+    "type": "Lễ hội & Sự kiện",
+    "image": "/images/lehoi/lhsk5.jpg",
+    "cover": "/images/lehoi/lhsk5.jpg",
+    "title": "Festival Trái Cây Nam Bộ",
+    "time": "01/06/2025 - 15/06/2025",
+    "createdAt": "2025-08-27",
+    "description": "Festival Trái Cây Nam Bộ diễn ra tại TP. Mỹ Tho, Tiền Giang, giới thiệu hàng trăm loại trái cây đặc sản cùng nhiều trò chơi dân gian hấp dẫn.",
+    "contentHtml":"<h3 class='uk-text-center'>Lorem Ipsum</h3><h3>What is Lorem Ipsum?</h3><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>"
+  }
+]

@@ -1,0 +1,91 @@
+.card-item-dd {
+    border-radius: 5px  !important;
+    /* border: solid 1px; */
+    overflow: hidden;
+}
+.card-item-dd:hover {
+    box-shadow: 5px 5px 12px 0px rgba(199, 25, 147, 0.815);
+}
+.card-item-dd > .uk-card-body {
+    height: 55%;
+}
+.card-item-dd .title {
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+.card-item-dd .title h4 {
+    font-weight: bold;
+}
+.img-res img {
+    width: 100%;
+    height: 100%;
+}
+.card-grid-content .img-res {
+    height: 45%;
+}
+.cg-detail {
+    background: rgba(178,0,94,0.6);
+    height: 45%;
+    display: block;
+    text-decoration: none !important;
+}
+.cg-detail > div h5 {
+    font-weight: bold;
+    font-size: 1rem;
+    color: white;
+}
+.cg-detail > div p {
+    font-size: 0.875rem;
+    color: white;
+}
+.cg-detail > div {
+    padding: 10px 5px 5px 10px !important;
+}
+.cg-function {
+    background: #fff;
+    height: 55%;
+    padding: 5px 20px 5px 20px;
+}
+.cg-function a {
+    display: block;
+    text-align: center;
+    text-decoration: none !important;
+    border: none;
+    border-radius: 5px;
+    color: white !important;
+    margin-top: 10px;
+    text-transform: uppercase;
+}
+.cg-function .chi-tiet {
+    background-color: #009ae5;
+}
+.cg-function .dat-ban {
+    background-color: #35C350;
+}
+
+.card-grid-content .uk-card-body .title>p {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 5px 10px;
+}
+.card-grid-content .uk-card-body p {
+    font-size: 1rem;
+    margin: 10px 10px;
+}
+.card-grid-content .uk-card-body p.type {
+    font-size: 0.75rem;
+    display: inline;
+    background-color: rgba(199, 25, 147);
+    padding: 2px 10px;
+    margin: 0px 10px;
+    color: white;
+    border-radius: 10px;
+    text-transform: uppercase;
+}
+.card-grid-content .uk-card-body {
+    padding: 0 !important;
+}
+.card-grid-content .cg-function .chi-tiet {
+    margin: 10px;
+}

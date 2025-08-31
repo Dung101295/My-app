@@ -1,0 +1,87 @@
+.place-detail .pd-main{
+  position: relative;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.place-detail .pd-main__img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  aspect-ratio: 16/9;                 /* ảnh lớn tỉ lệ 16:9 */
+  display: block;
+}
+
+.place-detail .pd-main__caption{
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  padding: 12px 16px;
+  color: #fff;
+  background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.6) 70%);
+  text-transform: uppercase;
+  font-weight: 800;
+  letter-spacing: .3px;
+}
+
+.place-detail .pd-thumbs{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  max-height: 480px;
+  overflow: auto;
+  padding-right: 4px;
+}
+
+.place-detail .pd-thumb{
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 4px;
+  overflow: hidden;
+  outline: none;
+}
+
+.place-detail .pd-thumb img{
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  display: block;
+  transition: transform .25s ease;
+}
+
+.place-detail .pd-thumb:hover img{
+  transform: scale(1.03);
+}
+
+.place-detail .pd-thumb.is-active{
+  box-shadow: 0 0 0 3px #1e87f0 inset;      /* viền xanh khi chọn */
+  border-radius: 4px;
+}
+
+.place-detail .pd-intro p{
+  line-height: 1.6;
+}
+.icon-color {
+    color: orange;
+}
+@media (max-width: 768px) {
+  .place-detail .pd-thumbs {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    max-height: none;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 8px 0;
+  }
+
+  .place-detail .pd-thumb {
+    flex: 0 0 100px; /* mỗi thumbnail rộng 100px */
+  }
+
+  .place-detail .pd-thumb img {
+    aspect-ratio: 1/1;
+  }
+}
